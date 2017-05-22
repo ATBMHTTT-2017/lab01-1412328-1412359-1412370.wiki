@@ -16,7 +16,7 @@ CREATE ROLE GiamDoc NOT IDENTIFIED;
 GRANT create session TO GiamDoc;
 GRANT select ON GiamDoc_view1 TO GiamDoc;
 GRANT GiamDoc TO NV3,NV6,NV12,NV15,NV25;
-```sql
+```
 
 DEMO: 
 ![](https://github.com/ATBMHTTT-2017/lab01-1412328-1412359-1412370/blob/master/dac2.gif)
