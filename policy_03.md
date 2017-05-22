@@ -2,4 +2,4 @@
 ## Giải pháp:
 
 Tạo role TruongPhong
-'CREATE ROLE TruongPhong NOT IDENTIFIED;'
+`CREATE ROLE TruongPhong NOT IDENTIFIED;`
